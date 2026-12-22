@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "appName": "My Keyboard",
+  "packageName": "com.typecraft.ime",
+  "themeId": "obsidian-slate",
+  "colors": {
+    "canvasBg": "#12161D",
+    "keyBg": "#232A36",
+    "keyPressedBg": "#374254",
+    "modifierBg": "#1A2029",
+    "keyText": "#F1F5F9",
+    "hintText": "#8A96A8",
+    "accentBg": "#2563EB",
+    "accentText": "#FFFFFF",
+    "toolbarBg": "#0E1218",
+    "borderColor": "#313B4B",
+    "trailColor": "#60A5FA"
+  },
+  "hasCustomBackground": false,
+  "backgroundDim": 55,
+  "backgroundBlur": 0,
+  "layout": {
+    "keyHeightDp": 42,
+    "keyRadiusDp": 6,
+    "keyShape": "raised",
+    "horizontalGapDp": 3,
+    "verticalGapDp": 5,
+    "bottomPaddingDp": 6,
+    "keyBorderWidthDp": 1,
+    "keyOpacityPercent": 96,
+    "keyShadow": true,
+    "handedMode": "full",
+    "topNumberMode": "hints",
+    "showNumberRow": false,
+    "numberRowCompact": true,
+    "showToolbar": true,
+    "toolbarButtons": [
+      "emoji",
+      "kitchen",
+      "clipboard",
+      "editing",
+      "ai",
+      "voice",
+      "onehand",
+      "language"
+    ],
+    "showSymbolHints": true,
+    "showKeyPopup": true,
+    "showCommaKey": true,
+    "showPeriodKey": true,
+    "showGlobeKey": true,
+    "showEmojiKey": true,
+    "spacebarLabelMode": "hidden",
+    "spacebarGestureMode": "cursor",
+    "longPressMs": 320
+  },
+  "typography": {
+    "keycapFont": "dm-sans",
+    "keyLabelSp": 16,
+    "keyFontWeight": 500,
+    "outputTextStyle": "normal",
+    "uppercaseKeys": false
+  },
+  "gestures": {
+    "glideEnabled": true,
+    "showGlideTrail": true,
+    "trailStyle": "glow",
+    "trailWidthDp": 5,
+    "trailFadeMs": 420,
+    "autoSpaceAfterGlide": true,
+    "swipeSpacebarCursor": true,
+    "swipeBackspaceDeleteWord": true,
+    "autoCapitalize": true
+  },
+  "feedback": {
+    "soundEnabled": true,
+    "soundProfile": "soft",
+    "soundVolumePercent": 45,
+    "hapticDurationMs": 12
+  },
+  "languages": {
+    "primaryLanguage": "en",
+    "enabledLanguages": [
+      "en",
+      "hi",
+      "es"
+    ],
+    "autoCorrect": true,
+    "showPredictions": true,
+    "customWords": [
+      {
+        "word": "TypeCraft",
+        "language": "en",
+        "shortcut": null
+      },
+      {
+        "word": "namaste",
+        "language": "hi",
+        "shortcut": "nms"
+      },
+      {
+        "word": "On my way!",
+        "language": "en",
+        "shortcut": "omw"
+      }
+    ]
+  }
+}
